@@ -3,7 +3,7 @@
 
 Setup(context =>
 {
-    InstallTool("dotnet:?package=bri&version=2026.11.11.1200");
+    InstallTool("dotnet:?package=bri&version=2026.11.12.1227");
 
     return new BuildData(
         context.HasArgument("preview"),
